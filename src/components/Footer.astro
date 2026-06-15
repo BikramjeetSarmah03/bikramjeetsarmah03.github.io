@@ -1,0 +1,17 @@
+---
+import { siteConfig } from "../config";
+---
+
+<footer class="px-8 lg:px-12 py-8">
+  <div class="flex items-center justify-between">
+    <p class="text-[10px] font-mono text-gray-300 dark:text-zinc-600">
+      © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
+    </p>
+    <a
+      href="#about"
+      class="text-[10px] font-mono text-gray-400 dark:text-zinc-500 hover:text-gray-650 dark:hover:text-zinc-300 transition-colors"
+    >
+      back to top ↑
+    </a>
+  </div>
+</footer>
