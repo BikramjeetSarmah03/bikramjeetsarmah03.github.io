@@ -1,0 +1,23 @@
+---
+import Section from "./Section.astro";
+import { siteConfig } from "../config";
+const { channel, social } = siteConfig;
+const links = [
+  { label: "Watch on YouTube", href: social.youtube },
+  { label: "Follow on Instagram", href: social.instagram },
+].filter((link) => link.href);
+---
+
+{links.length > 0 && (
+  <Section id="videos" title="Videos">
+    <h3 class="text-xl font-semibold tracking-tight text-gray-900">{channel.name}</h3>
+    <p class="mt-2 text-base text-gray-600">{channel.description}</p>
+    <div class="mt-5 flex flex-wrap gap-3">
+      {links.map((link) => (
+        <a href={link.href} target="_blank" rel="noopener noreferrer" class="rounded-md border border-(--accent-color) px-4 py-2 text-sm font-medium text-(--accent-color) hover:bg-blue-50">
+          {link.label} ↗
+        </a>
+      ))}
+    </div>
+  </Section>
+)}

@@ -1,35 +1,19 @@
 export const personal = {
   name: "Bikramjeet Sarmah",
-
-  title: "Systems Architect • Distributed Systems • Physical AI",
-
+  title: "Founding Engineer · Backend & Platform Systems",
+  location: "Guwahati, India · Open to remote and relocation",
   tagline:
-    "I build systems that operate at scale — from cloud-native platforms and operational software to intelligent machines interacting with the physical world.<br><br>Over the last 6+ years, I've architected production systems, led engineering teams, shipped products from scratch, and built platforms powering real business operations. Today, I'm exploring the intersection of distributed systems, robotics, edge computing, and Physical AI.",
-
+    "I build products from zero to production: the architecture, the backend, the apps and the cloud underneath them.",
   description:
-    "Portfolio website of Bikramjeet Sarmah",
-
+    "Bikramjeet Sarmah is a founding engineer with 6+ years of experience building backend platforms, multi-tenant SaaS and real-time dispatch systems.",
+  siteUrl: "https://bikramjeetsarmah03.github.io",
   accentColor: "#2563eb",
-
+  resume: "/Bikramjeet_Sarmah_Resume.pdf",
   social: {
     email: "dev.bikramjeet@gmail.com",
-    linkedin: "https://linkedin.com/in/bikramjeetsarmah",
     github: "https://github.com/bikramjeetsarmah03",
+    linkedin: "https://linkedin.com/in/bikram-jeet-sarmah",
+    youtube: "https://www.youtube.com/@decodekarodev",
+    instagram: "https://www.instagram.com/decodekaro.dev/",
   },
-};
-
-
-export const personalLife = {
-  intro:
-    "Engineering is only one part of my life.",
-
-  interests: [
-    "Mountain biking",
-    "Fitness",
-    "Learning new technologies",
-    "Robotics tinkering",
-    "Linux and servers",
-    "Understanding how things work",
-    "Building weird side projects",
-  ],
 };
